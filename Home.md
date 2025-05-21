@@ -1,1 +1,1 @@
-Welcome to the The Unofficial Github Image CDN (TUGCDN) wiki!
+Welcome to the The Unofficial Github Image CDN (TugI CDN) wiki!
